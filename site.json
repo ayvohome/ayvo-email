@@ -1,0 +1,15 @@
+{
+  "name": "email.ayvo-home.eu",
+  "files": {
+    "/": "mail.html",
+    "/mail": "mail.html",
+    "/apple-touch-icon.png": "assets/apple-touch-icon.png",
+    "/favicon.png": "assets/ayvo.png",
+    "/app.css": "app.css",
+    "/mail.js": "mail.js",
+    "/notify.js": "notify.js",
+    "/logo.png": "assets/mark.png",
+    "/figtree.woff2": "assets/figtree.woff2",
+    "/ayvo-standard.woff2": "assets/ayvo-standard.woff2"
+  }
+}
